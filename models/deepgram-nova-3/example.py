@@ -1,32 +1,22 @@
-"""Deepgram Nova-3, Python.
+"""Deepgram Nova-3, Python (OpenAI SDK).
 
 Sign in first with login.py at the repository root, or set EMPIRIOLABS_API_KEY to an API key from
 https://platform.empiriolabs.ai/dashboard/api-keys.
-Requires: pip install requests
+Requires: pip install openai
 https://empiriolabs.ai/models/deepgram-nova-3
 """
 
 import os
-import requests
+from openai import OpenAI
 
-response = requests.post(
-    "https://api.empiriolabs.ai/v1/audio/transcriptions",
-    headers={"Authorization": f"Bearer {os.environ['EMPIRIOLABS_API_KEY']}"},
-    json={
-        "model": "deepgram-nova-3",
-        "audio_url": "https://example.com/meeting-recording.mp3",
-    },
+client = OpenAI(
+    base_url="https://api.empiriolabs.ai/v1",
+    api_key=os.environ["EMPIRIOLABS_API_KEY"],
 )
-job = response.json()
 
-# Generation runs as an async job. Poll until it completes.
-import time
-while True:
-    status = requests.get(
-        f"https://api.empiriolabs.ai/v1/jobs/{job['job_id']}",
-        headers={"Authorization": f"Bearer {os.environ['EMPIRIOLABS_API_KEY']}"},
-    ).json()
-    if status.get("status") in ("completed", "failed"):
-        print(status)
-        break
-    time.sleep(5)
+with open("meeting-recording.mp3", "rb") as audio:
+    transcript = client.audio.transcriptions.create(
+        model="deepgram-nova-3",
+        file=audio,
+    )
+print(transcript.text)

@@ -2,7 +2,7 @@
 
 Context-aware transcription for proper nouns, technical terms, dialects, and difficult audio including whispers, fast speech, and singing.
 
-StepAudio 3 ASR Max runs through `POST /v1/audio/transcriptions`. The request returns a `job_id` right away; poll `GET /v1/jobs/{job_id}` until the job completes and read the output URLs from the result.
+StepAudio 3 ASR Max transcribes audio through POST /v1/audio/transcriptions and returns the transcript. Upload the recording as file, or send its public URL in audio_url, with the model id stepaudio-3-asr-max. OpenAI SDKs work as-is. A request still running after about 100 seconds returns a job_id instead: poll GET /v1/jobs/{job_id} until the job completes, and its result holds the transcript. A Prefer: respond-async header asks for the job id at once.
 
 | | |
 | --- | --- |
@@ -15,83 +15,54 @@ StepAudio 3 ASR Max runs through `POST /v1/audio/transcriptions`. The request re
 
 ```bash
 eval "$(python ../../login.py)"   # sign in, or: export EMPIRIOLABS_API_KEY="sk-empiriolabs-..."
-bash submit.sh
-JOB_ID=<the job_id submit.sh returned> bash poll.sh
-pip install requests && python example.py
+bash request.sh
+pip install openai && python example.py
 ```
 
-## cURL: submit the job
+## cURL
 
-[`submit.sh`](submit.sh)
+[`request.sh`](request.sh)
 
 ```bash
 #!/usr/bin/env bash
-# StepAudio 3 ASR Max, cURL: submit the job
+# StepAudio 3 ASR Max, cURL
 # https://empiriolabs.ai/models/stepaudio-3-asr-max
 set -euo pipefail
 : "${EMPIRIOLABS_API_KEY:?Sign in first with login.py at the repository root, or set an API key from https://platform.empiriolabs.ai/dashboard/api-keys}"
 
 curl https://api.empiriolabs.ai/v1/audio/transcriptions \
   -H "Authorization: Bearer $EMPIRIOLABS_API_KEY" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "model": "stepaudio-3-asr-max",
-    "audio_url": "https://example.com/meeting-recording.mp3"
-  }'
+  -F "model=stepaudio-3-asr-max" \
+  -F "file=@meeting-recording.mp3"
 ```
 
-## cURL: poll for the result
-
-[`poll.sh`](poll.sh)
-
-```bash
-#!/usr/bin/env bash
-# StepAudio 3 ASR Max, cURL: poll for the result
-# https://empiriolabs.ai/models/stepaudio-3-asr-max
-set -euo pipefail
-: "${EMPIRIOLABS_API_KEY:?Sign in first with login.py at the repository root, or set an API key from https://platform.empiriolabs.ai/dashboard/api-keys}"
-
-curl https://api.empiriolabs.ai/v1/jobs/${JOB_ID:?Set JOB_ID to the job_id that submit.sh returned} \
-  -H "Authorization: Bearer $EMPIRIOLABS_API_KEY"
-```
-
-## Python
+## Python (OpenAI SDK)
 
 [`example.py`](example.py)
 
 ```python
-"""StepAudio 3 ASR Max, Python.
+"""StepAudio 3 ASR Max, Python (OpenAI SDK).
 
 Sign in first with login.py at the repository root, or set EMPIRIOLABS_API_KEY to an API key from
 https://platform.empiriolabs.ai/dashboard/api-keys.
-Requires: pip install requests
+Requires: pip install openai
 https://empiriolabs.ai/models/stepaudio-3-asr-max
 """
 
 import os
-import requests
+from openai import OpenAI
 
-response = requests.post(
-    "https://api.empiriolabs.ai/v1/audio/transcriptions",
-    headers={"Authorization": f"Bearer {os.environ['EMPIRIOLABS_API_KEY']}"},
-    json={
-        "model": "stepaudio-3-asr-max",
-        "audio_url": "https://example.com/meeting-recording.mp3",
-    },
+client = OpenAI(
+    base_url="https://api.empiriolabs.ai/v1",
+    api_key=os.environ["EMPIRIOLABS_API_KEY"],
 )
-job = response.json()
 
-# Generation runs as an async job. Poll until it completes.
-import time
-while True:
-    status = requests.get(
-        f"https://api.empiriolabs.ai/v1/jobs/{job['job_id']}",
-        headers={"Authorization": f"Bearer {os.environ['EMPIRIOLABS_API_KEY']}"},
-    ).json()
-    if status.get("status") in ("completed", "failed"):
-        print(status)
-        break
-    time.sleep(5)
+with open("meeting-recording.mp3", "rb") as audio:
+    transcript = client.audio.transcriptions.create(
+        model="stepaudio-3-asr-max",
+        file=audio,
+    )
+print(transcript.text)
 ```
 
 ## Links

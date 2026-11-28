@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
-# OpenAI Whisper 1, cURL: poll for the result
+# OpenAI Whisper 1, cURL
 # https://empiriolabs.ai/models/openai-whisper-1
 set -euo pipefail
 : "${EMPIRIOLABS_API_KEY:?Sign in first with login.py at the repository root, or set an API key from https://platform.empiriolabs.ai/dashboard/api-keys}"
 
-curl https://api.empiriolabs.ai/v1/jobs/${JOB_ID:?Set JOB_ID to the job_id that submit.sh returned} \
-  -H "Authorization: Bearer $EMPIRIOLABS_API_KEY"
+curl https://api.empiriolabs.ai/v1/audio/transcriptions \
+  -H "Authorization: Bearer $EMPIRIOLABS_API_KEY" \
+  -F "model=openai-whisper-1" \
+  -F "file=@meeting-recording.mp3"
