@@ -12,7 +12,7 @@
 Runnable cURL and Python for every model in the EmpirioLabs AI catalog.
 
 <p>
-  <a href="https://empiriolabs.ai/models"><img alt="231 models" src="https://img.shields.io/badge/Models-231-1f6feb?style=flat-square"></a>
+  <a href="https://empiriolabs.ai/models"><img alt="230 models" src="https://img.shields.io/badge/Models-230-1f6feb?style=flat-square"></a>
   <a href="https://docs.empiriolabs.ai/welcome"><img alt="Documentation" src="https://img.shields.io/badge/Docs-docs.empiriolabs.ai-0a66c2?style=flat-square"></a>
   <a href="https://platform.empiriolabs.ai/dashboard/api-keys"><img alt="Get an API key" src="https://img.shields.io/badge/API%20key-Get%20one-0b8a5a?style=flat-square"></a>
   <a href="LICENSE"><img alt="License: MIT-0" src="https://img.shields.io/badge/License-MIT--0-555555?style=flat-square"></a>
@@ -32,7 +32,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 
 ## Models
 
-231 models in 12 categories: [3D Generation](#3d-generation-21), [Audio Generation](#audio-generation-45), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-1), [Embeddings](#embeddings-4), [Image Generation](#image-generation-18), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-73), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-15), [Video Generation](#video-generation-37).
+230 models in 12 categories: [3D Generation](#3d-generation-21), [Audio Generation](#audio-generation-45), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-1), [Embeddings](#embeddings-4), [Image Generation](#image-generation-18), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-72), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-15), [Video Generation](#video-generation-37).
 
 ### 3D Generation (21)
 
@@ -178,11 +178,10 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Tavily Research](https://empiriolabs.ai/models/tavily-research) | Tavily | `POST /v1/research` | [models/tavily-research](models/tavily-research) |
 | [Tavily Search](https://empiriolabs.ai/models/tavily-search) | Tavily | `POST /v1/search` | [models/tavily-search](models/tavily-search) |
 
-### Text Generation (73)
+### Text Generation (72)
 
 | Model | Provider | Endpoint | Examples |
 | --- | --- | --- | --- |
-| [DeepReasoning](https://empiriolabs.ai/models/deepreasoning) | WinFunc | `POST /v1/chat/completions` | [models/deepreasoning](models/deepreasoning) |
 | [DeepSeek V4 Flash 0731](https://empiriolabs.ai/models/deepseek-v4-flash-0731) | DeepSeek | `POST /v1/chat/completions` | [models/deepseek-v4-flash-0731](models/deepseek-v4-flash-0731) |
 | [DeepSeek V4 Pro](https://empiriolabs.ai/models/deepseek-v4-pro) | DeepSeek | `POST /v1/chat/completions` | [models/deepseek-v4-pro](models/deepseek-v4-pro) |
 | [DeepSeek V4 Pro 0813](https://empiriolabs.ai/models/deepseek-v4-pro-0813) | DeepSeek | `POST /v1/chat/completions` | [models/deepseek-v4-pro-0813](models/deepseek-v4-pro-0813) |
