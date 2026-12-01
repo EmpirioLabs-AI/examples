@@ -12,7 +12,7 @@
 Runnable cURL and Python for every model in the EmpirioLabs AI catalog.
 
 <p>
-  <a href="https://empiriolabs.ai/models"><img alt="230 models" src="https://img.shields.io/badge/Models-230-1f6feb?style=flat-square"></a>
+  <a href="https://empiriolabs.ai/models"><img alt="231 models" src="https://img.shields.io/badge/Models-231-1f6feb?style=flat-square"></a>
   <a href="https://docs.empiriolabs.ai/welcome"><img alt="Documentation" src="https://img.shields.io/badge/Docs-docs.empiriolabs.ai-0a66c2?style=flat-square"></a>
   <a href="https://platform.empiriolabs.ai/dashboard/api-keys"><img alt="Get an API key" src="https://img.shields.io/badge/API%20key-Get%20one-0b8a5a?style=flat-square"></a>
   <a href="LICENSE"><img alt="License: MIT-0" src="https://img.shields.io/badge/License-MIT--0-555555?style=flat-square"></a>
@@ -32,7 +32,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 
 ## Models
 
-230 models in 12 categories: [3D Generation](#3d-generation-21), [Audio Generation](#audio-generation-45), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-1), [Embeddings](#embeddings-4), [Image Generation](#image-generation-18), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-72), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-15), [Video Generation](#video-generation-37).
+231 models in 12 categories: [3D Generation](#3d-generation-21), [Audio Generation](#audio-generation-45), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-1), [Embeddings](#embeddings-4), [Image Generation](#image-generation-18), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-73), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-15), [Video Generation](#video-generation-37).
 
 ### 3D Generation (21)
 
@@ -178,7 +178,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Tavily Research](https://empiriolabs.ai/models/tavily-research) | Tavily | `POST /v1/research` | [models/tavily-research](models/tavily-research) |
 | [Tavily Search](https://empiriolabs.ai/models/tavily-search) | Tavily | `POST /v1/search` | [models/tavily-search](models/tavily-search) |
 
-### Text Generation (72)
+### Text Generation (73)
 
 | Model | Provider | Endpoint | Examples |
 | --- | --- | --- | --- |
@@ -251,6 +251,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Step 3.5 Flash](https://empiriolabs.ai/models/step-3-5-flash) | StepFun | `POST /v1/chat/completions` | [models/step-3-5-flash](models/step-3-5-flash) |
 | [Step 3.5 Flash 2603](https://empiriolabs.ai/models/step-3-5-flash-2603) | StepFun | `POST /v1/chat/completions` | [models/step-3-5-flash-2603](models/step-3-5-flash-2603) |
 | [Step 3.7 Flash](https://empiriolabs.ai/models/step-3-7-flash) | StepFun | `POST /v1/chat/completions` | [models/step-3-7-flash](models/step-3-7-flash) |
+| [Step 5](https://empiriolabs.ai/models/step-5) | StepFun | `POST /v1/chat/completions` | [models/step-5](models/step-5) |
 | [Step 5 Preview](https://empiriolabs.ai/models/step-5-preview) | StepFun | `POST /v1/chat/completions` | [models/step-5-preview](models/step-5-preview) |
 | [StepAudio 2.5 Chat](https://empiriolabs.ai/models/stepaudio-2-5-chat) | StepFun | `POST /v1/chat/completions` | [models/stepaudio-2-5-chat](models/stepaudio-2-5-chat) |
 | [StepAudio 3 Chat](https://empiriolabs.ai/models/stepaudio-3-chat) | StepFun | `POST /v1/chat/completions` | [models/stepaudio-3-chat](models/stepaudio-3-chat) |
