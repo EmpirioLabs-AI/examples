@@ -12,7 +12,7 @@
 Runnable cURL and Python for every model in the EmpirioLabs AI catalog.
 
 <p>
-  <a href="https://empiriolabs.ai/models"><img alt="231 models" src="https://img.shields.io/badge/Models-231-1f6feb?style=flat-square"></a>
+  <a href="https://empiriolabs.ai/models"><img alt="233 models" src="https://img.shields.io/badge/Models-233-1f6feb?style=flat-square"></a>
   <a href="https://docs.empiriolabs.ai/welcome"><img alt="Documentation" src="https://img.shields.io/badge/Docs-docs.empiriolabs.ai-0a66c2?style=flat-square"></a>
   <a href="https://platform.empiriolabs.ai/dashboard/api-keys"><img alt="Get an API key" src="https://img.shields.io/badge/API%20key-Get%20one-0b8a5a?style=flat-square"></a>
   <a href="LICENSE"><img alt="License: MIT-0" src="https://img.shields.io/badge/License-MIT--0-555555?style=flat-square"></a>
@@ -32,7 +32,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 
 ## Models
 
-231 models in 12 categories: [3D Generation](#3d-generation-21), [Audio Generation](#audio-generation-45), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-1), [Embeddings](#embeddings-4), [Image Generation](#image-generation-18), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-73), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-15), [Video Generation](#video-generation-37).
+233 models in 12 categories: [3D Generation](#3d-generation-21), [Audio Generation](#audio-generation-45), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-1), [Embeddings](#embeddings-4), [Image Generation](#image-generation-18), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-75), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-15), [Video Generation](#video-generation-37).
 
 ### 3D Generation (21)
 
@@ -178,7 +178,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Tavily Research](https://empiriolabs.ai/models/tavily-research) | Tavily | `POST /v1/research` | [models/tavily-research](models/tavily-research) |
 | [Tavily Search](https://empiriolabs.ai/models/tavily-search) | Tavily | `POST /v1/search` | [models/tavily-search](models/tavily-search) |
 
-### Text Generation (73)
+### Text Generation (75)
 
 | Model | Provider | Endpoint | Examples |
 | --- | --- | --- | --- |
@@ -200,6 +200,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [GLM 5.2](https://empiriolabs.ai/models/glm-5-2) | Z.ai | `POST /v1/chat/completions` | [models/glm-5-2](models/glm-5-2) |
 | [GLM 5.3](https://empiriolabs.ai/models/glm-5-3) | Z.ai | `POST /v1/chat/completions` | [models/glm-5-3](models/glm-5-3) |
 | [GLM 5.3 Flash](https://empiriolabs.ai/models/glm-5-3-flash) | Z.ai | `POST /v1/chat/completions` | [models/glm-5-3-flash](models/glm-5-3-flash) |
+| [GLM 5.4](https://empiriolabs.ai/models/glm-5-4) | Z.ai | `POST /v1/chat/completions` | [models/glm-5-4](models/glm-5-4) |
 | [Kimi K2.6](https://empiriolabs.ai/models/kimi-k2-6) | Moonshot AI | `POST /v1/chat/completions` | [models/kimi-k2-6](models/kimi-k2-6) |
 | [Kimi K2.7 Code](https://empiriolabs.ai/models/kimi-k2-7-code) | Moonshot AI | `POST /v1/chat/completions` | [models/kimi-k2-7-code](models/kimi-k2-7-code) |
 | [Kimi K2.7 Code Highspeed](https://empiriolabs.ai/models/kimi-k2-7-code-highspeed) | Moonshot AI | `POST /v1/chat/completions` | [models/kimi-k2-7-code-highspeed](models/kimi-k2-7-code-highspeed) |
@@ -210,6 +211,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [MiMo V2.6 Pro UltraSpeed](https://empiriolabs.ai/models/mimo-v2-6-pro-ultraspeed) | Xiaomi | `POST /v1/chat/completions` | [models/mimo-v2-6-pro-ultraspeed](models/mimo-v2-6-pro-ultraspeed) |
 | [MiniMax M3](https://empiriolabs.ai/models/minimax-m3) | MiniMax | `POST /v1/chat/completions` | [models/minimax-m3](models/minimax-m3) |
 | [MiniMax M3.1 Flash](https://empiriolabs.ai/models/minimax-m3-1-flash) | MiniMax | `POST /v1/chat/completions` | [models/minimax-m3-1-flash](models/minimax-m3-1-flash) |
+| [MiniMax M4](https://empiriolabs.ai/models/minimax-m4) | MiniMax | `POST /v1/chat/completions` | [models/minimax-m4](models/minimax-m4) |
 | [Mistral Small 3.1](https://empiriolabs.ai/models/mistral-small-3-1) | Mistral AI | `POST /v1/chat/completions` | [models/mistral-small-3-1](models/mistral-small-3-1) |
 | [Mistral Small 4](https://empiriolabs.ai/models/mistral-small-4) | Mistral AI | `POST /v1/chat/completions` | [models/mistral-small-4](models/mistral-small-4) |
 | [Muse Glimmer 30B](https://empiriolabs.ai/models/muse-glimmer-30b) | Meta AI | `POST /v1/chat/completions` | [models/muse-glimmer-30b](models/muse-glimmer-30b) |
