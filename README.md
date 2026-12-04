@@ -12,7 +12,7 @@
 Runnable cURL and Python for every model in the EmpirioLabs AI catalog.
 
 <p>
-  <a href="https://empiriolabs.ai/models"><img alt="233 models" src="https://img.shields.io/badge/Models-233-1f6feb?style=flat-square"></a>
+  <a href="https://empiriolabs.ai/models"><img alt="235 models" src="https://img.shields.io/badge/Models-235-1f6feb?style=flat-square"></a>
   <a href="https://docs.empiriolabs.ai/welcome"><img alt="Documentation" src="https://img.shields.io/badge/Docs-docs.empiriolabs.ai-0a66c2?style=flat-square"></a>
   <a href="https://platform.empiriolabs.ai/dashboard/api-keys"><img alt="Get an API key" src="https://img.shields.io/badge/API%20key-Get%20one-0b8a5a?style=flat-square"></a>
   <a href="LICENSE"><img alt="License: MIT-0" src="https://img.shields.io/badge/License-MIT--0-555555?style=flat-square"></a>
@@ -32,7 +32,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 
 ## Models
 
-233 models in 12 categories: [3D Generation](#3d-generation-21), [Audio Generation](#audio-generation-45), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-1), [Embeddings](#embeddings-4), [Image Generation](#image-generation-18), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-75), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-15), [Video Generation](#video-generation-37).
+235 models in 12 categories: [3D Generation](#3d-generation-21), [Audio Generation](#audio-generation-46), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-1), [Embeddings](#embeddings-4), [Image Generation](#image-generation-18), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-76), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-15), [Video Generation](#video-generation-37).
 
 ### 3D Generation (21)
 
@@ -60,7 +60,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Meshy UV Unwrap](https://empiriolabs.ai/models/meshy-uv-unwrap) | Meshy | `POST /v1/3d/generations` | [models/meshy-uv-unwrap](models/meshy-uv-unwrap) |
 | [TRELLIS.2 4B](https://empiriolabs.ai/models/trellis-2-4b) | Microsoft | `POST /v1/3d/generations` | [models/trellis-2-4b](models/trellis-2-4b) |
 
-### Audio Generation (45)
+### Audio Generation (46)
 
 | Model | Provider | Endpoint | Examples |
 | --- | --- | --- | --- |
@@ -72,6 +72,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Gemini 3.8 Flash-Lite TTS](https://empiriolabs.ai/models/gemini-3-8-flash-lite-tts) | Google | `POST /v1/audio/speech` | [models/gemini-3-8-flash-lite-tts](models/gemini-3-8-flash-lite-tts) |
 | [Gemini 3.8 Live](https://empiriolabs.ai/models/gemini-3-8-live) | Google | `WEBSOCKET /v1/realtime` | [models/gemini-3-8-live](models/gemini-3-8-live) |
 | [Gemini 3.8 Live Extended Thinking](https://empiriolabs.ai/models/gemini-3-8-live-extended-thinking) | Google | `WEBSOCKET /v1/realtime` | [models/gemini-3-8-live-extended-thinking](models/gemini-3-8-live-extended-thinking) |
+| [Gemini 4 Live](https://empiriolabs.ai/models/gemini-4-live) | Google | `WEBSOCKET /v1/realtime` | [models/gemini-4-live](models/gemini-4-live) |
 | [GLM TTS](https://empiriolabs.ai/models/glm-tts) | Z.ai | `POST /v1/audio/speech` | [models/glm-tts](models/glm-tts) |
 | [MiniMax Music 3](https://empiriolabs.ai/models/minimax-music-3) | MiniMax | `POST /v1/audio/generations` | [models/minimax-music-3](models/minimax-music-3) |
 | [Qwen Audio 3.0 Realtime Flash](https://empiriolabs.ai/models/qwen-audio-3-0-realtime-flash) | Alibaba Cloud | `WEBSOCKET /v1/realtime` | [models/qwen-audio-3-0-realtime-flash](models/qwen-audio-3-0-realtime-flash) |
@@ -178,7 +179,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Tavily Research](https://empiriolabs.ai/models/tavily-research) | Tavily | `POST /v1/research` | [models/tavily-research](models/tavily-research) |
 | [Tavily Search](https://empiriolabs.ai/models/tavily-search) | Tavily | `POST /v1/search` | [models/tavily-search](models/tavily-search) |
 
-### Text Generation (75)
+### Text Generation (76)
 
 | Model | Provider | Endpoint | Examples |
 | --- | --- | --- | --- |
@@ -244,6 +245,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Qwen3.8 Max](https://empiriolabs.ai/models/qwen3-8-max) | Alibaba Cloud | `POST /v1/chat/completions` | [models/qwen3-8-max](models/qwen3-8-max) |
 | [Qwen3.8 Max 0902](https://empiriolabs.ai/models/qwen3-8-max-0902) | Alibaba Cloud | `POST /v1/chat/completions` | [models/qwen3-8-max-0902](models/qwen3-8-max-0902) |
 | [Qwen3.8 Omni Flash](https://empiriolabs.ai/models/qwen3-8-omni-flash) | Alibaba Cloud | `POST /v1/chat/completions` | [models/qwen3-8-omni-flash](models/qwen3-8-omni-flash) |
+| [Qwen4 35B-A3B](https://empiriolabs.ai/models/qwen4-35b-a3b) | Alibaba Cloud | `POST /v1/chat/completions` | [models/qwen4-35b-a3b](models/qwen4-35b-a3b) |
 | [Qwen4 Max](https://empiriolabs.ai/models/qwen4-max) | Alibaba Cloud | `POST /v1/chat/completions` | [models/qwen4-max](models/qwen4-max) |
 | [Seed 2.0 Code](https://empiriolabs.ai/models/seed-2-0-code) | ByteDance | `POST /v1/chat/completions` | [models/seed-2-0-code](models/seed-2-0-code) |
 | [Seed 2.0 Lite](https://empiriolabs.ai/models/seed-2-0-lite) | ByteDance | `POST /v1/chat/completions` | [models/seed-2-0-lite](models/seed-2-0-lite) |

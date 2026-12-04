@@ -1,6 +1,6 @@
 # Meshy 6 API examples
 
-3D generation from a prompt, one image, or up to four views, with textures up to 8K, PBR maps, baked lighting removal, quad remeshing, and six export formats.
+3D generation from a prompt, one image, or up to four views, with textures up to 8K, PBR maps, quad remeshing, and six export formats.
 
 Meshy 6 runs through `POST /v1/3d/generations`. The request returns a `job_id` right away; poll `GET /v1/jobs/{job_id}` until the job completes and read the output URLs from the result.
 
