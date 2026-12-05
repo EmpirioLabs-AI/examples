@@ -1,6 +1,6 @@
 # Qwen4 35B-A3B API examples
 
-Qwen4 35B-A3B is a mixture-of-experts model with about 3B active parameters, for fast reasoning, coding, tool use, and text, image, and video understanding on a 1M-token context.
+Mixture-of-experts model with about 3B active parameters for fast reasoning, coding, tool use, and image and video understanding, with a 128K context.
 
 Qwen4 35B-A3B serves the OpenAI-compatible Chat Completions API. Point any OpenAI SDK at `https://api.empiriolabs.ai/v1` with your EmpirioLabs API key and use the model id `qwen4-35b-a3b`.
 
