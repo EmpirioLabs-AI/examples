@@ -12,7 +12,7 @@
 Runnable cURL and Python for every model in the EmpirioLabs AI catalog.
 
 <p>
-  <a href="https://empiriolabs.ai/models"><img alt="235 models" src="https://img.shields.io/badge/Models-235-1f6feb?style=flat-square"></a>
+  <a href="https://empiriolabs.ai/models"><img alt="236 models" src="https://img.shields.io/badge/Models-236-1f6feb?style=flat-square"></a>
   <a href="https://docs.empiriolabs.ai/welcome"><img alt="Documentation" src="https://img.shields.io/badge/Docs-docs.empiriolabs.ai-0a66c2?style=flat-square"></a>
   <a href="https://platform.empiriolabs.ai/dashboard/api-keys"><img alt="Get an API key" src="https://img.shields.io/badge/API%20key-Get%20one-0b8a5a?style=flat-square"></a>
   <a href="LICENSE"><img alt="License: MIT-0" src="https://img.shields.io/badge/License-MIT--0-555555?style=flat-square"></a>
@@ -32,7 +32,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 
 ## Models
 
-235 models in 12 categories: [3D Generation](#3d-generation-21), [Audio Generation](#audio-generation-46), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-1), [Embeddings](#embeddings-4), [Image Generation](#image-generation-18), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-76), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-15), [Video Generation](#video-generation-37).
+236 models in 12 categories: [3D Generation](#3d-generation-21), [Audio Generation](#audio-generation-46), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-1), [Embeddings](#embeddings-4), [Image Generation](#image-generation-18), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-76), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-15), [Video Generation](#video-generation-38).
 
 ### 3D Generation (21)
 
@@ -287,13 +287,14 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [StepAudio 3 ASR Max](https://empiriolabs.ai/models/stepaudio-3-asr-max) | StepFun | `POST /v1/audio/transcriptions` | [models/stepaudio-3-asr-max](models/stepaudio-3-asr-max) |
 | [Whisper Large v3 Turbo](https://empiriolabs.ai/models/whisper-large-v3-turbo) | OpenAI | `POST /v1/audio/transcriptions` | [models/whisper-large-v3-turbo](models/whisper-large-v3-turbo) |
 
-### Video Generation (37)
+### Video Generation (38)
 
 | Model | Provider | Endpoint | Examples |
 | --- | --- | --- | --- |
 | [Grok Imagine Video 1.5](https://empiriolabs.ai/models/grok-imagine-video-1-5) | xAI | `POST /v1/videos/generations` | [models/grok-imagine-video-1-5](models/grok-imagine-video-1-5) |
 | [HappyHorse 1.0](https://empiriolabs.ai/models/happyhorse-1-0) | Alibaba Cloud | `POST /v1/videos/generations` | [models/happyhorse-1-0](models/happyhorse-1-0) |
 | [HappyHorse 1.1](https://empiriolabs.ai/models/happyhorse-1-1) | Alibaba Cloud | `POST /v1/videos/generations` | [models/happyhorse-1-1](models/happyhorse-1-1) |
+| [HappyWan](https://empiriolabs.ai/models/happywan) | Alibaba Cloud | `POST /v1/videos/generations` | [models/happywan](models/happywan) |
 | [Hunyuan Video 1.5](https://empiriolabs.ai/models/hunyuan-video-1-5) | Tencent | `POST /v1/videos/generations` | [models/hunyuan-video-1-5](models/hunyuan-video-1-5) |
 | [Kling 3.0 Turbo](https://empiriolabs.ai/models/kling-3-0-turbo) | Kling AI | `POST /v1/videos/generations` | [models/kling-3-0-turbo](models/kling-3-0-turbo) |
 | [Kling 4.0](https://empiriolabs.ai/models/kling-4-0) | Kling AI | `POST /v1/videos/generations` | [models/kling-4-0](models/kling-4-0) |
