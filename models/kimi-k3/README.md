@@ -1,6 +1,6 @@
 # Kimi K3 API examples
 
-Kimi K3 is Moonshot's flagship reasoning model with a 1M token context, always-on thinking, native web search, and text, image, and video inputs.
+Kimi K3 is Moonshot's flagship reasoning model with a 1M token context, always-on thinking, web search, and text and image inputs.
 
 Kimi K3 serves the OpenAI-compatible Chat Completions API. Point any OpenAI SDK at `https://api.empiriolabs.ai/v1` with your EmpirioLabs API key and use the model id `kimi-k3`.
 

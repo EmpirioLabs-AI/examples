@@ -12,7 +12,7 @@
 Runnable cURL and Python for every model in the EmpirioLabs AI catalog.
 
 <p>
-  <a href="https://empiriolabs.ai/models"><img alt="236 models" src="https://img.shields.io/badge/Models-236-1f6feb?style=flat-square"></a>
+  <a href="https://empiriolabs.ai/models"><img alt="243 models" src="https://img.shields.io/badge/Models-243-1f6feb?style=flat-square"></a>
   <a href="https://docs.empiriolabs.ai/welcome"><img alt="Documentation" src="https://img.shields.io/badge/Docs-docs.empiriolabs.ai-0a66c2?style=flat-square"></a>
   <a href="https://platform.empiriolabs.ai/dashboard/api-keys"><img alt="Get an API key" src="https://img.shields.io/badge/API%20key-Get%20one-0b8a5a?style=flat-square"></a>
   <a href="LICENSE"><img alt="License: MIT-0" src="https://img.shields.io/badge/License-MIT--0-555555?style=flat-square"></a>
@@ -32,9 +32,9 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 
 ## Models
 
-236 models in 12 categories: [3D Generation](#3d-generation-21), [Audio Generation](#audio-generation-46), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-1), [Embeddings](#embeddings-4), [Image Generation](#image-generation-18), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-76), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-15), [Video Generation](#video-generation-38).
+243 models in 12 categories: [3D Generation](#3d-generation-26), [Audio Generation](#audio-generation-46), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-1), [Embeddings](#embeddings-4), [Image Generation](#image-generation-18), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-78), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-15), [Video Generation](#video-generation-38).
 
-### 3D Generation (21)
+### 3D Generation (26)
 
 | Model | Provider | Endpoint | Examples |
 | --- | --- | --- | --- |
@@ -43,9 +43,11 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Meshy 6](https://empiriolabs.ai/models/meshy-6) | Meshy | `POST /v1/3d/generations` | [models/meshy-6](models/meshy-6) |
 | [Meshy 6 Lite](https://empiriolabs.ai/models/meshy-6-lite) | Meshy | `POST /v1/3d/generations` | [models/meshy-6-lite](models/meshy-6-lite) |
 | [Meshy 7.1](https://empiriolabs.ai/models/meshy-7-1) | Meshy | `POST /v1/3d/generations` | [models/meshy-7-1](models/meshy-7-1) |
+| [Meshy 7.5](https://empiriolabs.ai/models/meshy-7-5) | Meshy | `POST /v1/3d/generations` | [models/meshy-7-5](models/meshy-7-5) |
 | [Meshy Animation](https://empiriolabs.ai/models/meshy-animation) | Meshy | `POST /v1/3d/generations` | [models/meshy-animation](models/meshy-animation) |
 | [Meshy Auto Split](https://empiriolabs.ai/models/meshy-auto-split) | Meshy | `POST /v1/3d/generations` | [models/meshy-auto-split](models/meshy-auto-split) |
 | [Meshy Convert](https://empiriolabs.ai/models/meshy-convert) | Meshy | `POST /v1/3d/generations` | [models/meshy-convert](models/meshy-convert) |
+| [Meshy Model Edit](https://empiriolabs.ai/models/meshy-model-edit) | Meshy | `POST /v1/3d/generations` | [models/meshy-model-edit](models/meshy-model-edit) |
 | [Meshy Multi-Color Print](https://empiriolabs.ai/models/meshy-multi-color-print) | Meshy | `POST /v1/3d/generations` | [models/meshy-multi-color-print](models/meshy-multi-color-print) |
 | [Meshy Print Analysis](https://empiriolabs.ai/models/meshy-print-analysis) | Meshy | `POST /v1/3d/generations` | [models/meshy-print-analysis](models/meshy-print-analysis) |
 | [Meshy Print Repair](https://empiriolabs.ai/models/meshy-print-repair) | Meshy | `POST /v1/3d/generations` | [models/meshy-print-repair](models/meshy-print-repair) |
@@ -54,10 +56,13 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Meshy Resize](https://empiriolabs.ai/models/meshy-resize) | Meshy | `POST /v1/3d/generations` | [models/meshy-resize](models/meshy-resize) |
 | [Meshy Retexture](https://empiriolabs.ai/models/meshy-retexture) | Meshy | `POST /v1/3d/generations` | [models/meshy-retexture](models/meshy-retexture) |
 | [Meshy Rigging](https://empiriolabs.ai/models/meshy-rigging) | Meshy | `POST /v1/3d/generations` | [models/meshy-rigging](models/meshy-rigging) |
+| [Meshy Rigging Check](https://empiriolabs.ai/models/meshy-rigging-check) | Meshy | `POST /v1/3d/generations` | [models/meshy-rigging-check](models/meshy-rigging-check) |
 | [Meshy T2](https://empiriolabs.ai/models/meshy-t2) | Meshy | `POST /v1/3d/generations` | [models/meshy-t2](models/meshy-t2) |
 | [Meshy T2.5](https://empiriolabs.ai/models/meshy-t2-5) | Meshy | `POST /v1/3d/generations` | [models/meshy-t2-5](models/meshy-t2-5) |
+| [Meshy T3 Preview](https://empiriolabs.ai/models/meshy-t3-preview) | Meshy | `POST /v1/3d/generations` | [models/meshy-t3-preview](models/meshy-t3-preview) |
 | [Meshy Text to Motion](https://empiriolabs.ai/models/meshy-text-to-motion) | Meshy | `POST /v1/3d/generations` | [models/meshy-text-to-motion](models/meshy-text-to-motion) |
 | [Meshy UV Unwrap](https://empiriolabs.ai/models/meshy-uv-unwrap) | Meshy | `POST /v1/3d/generations` | [models/meshy-uv-unwrap](models/meshy-uv-unwrap) |
+| [Meshy Video to Motion](https://empiriolabs.ai/models/meshy-video-to-motion) | Meshy | `POST /v1/3d/generations` | [models/meshy-video-to-motion](models/meshy-video-to-motion) |
 | [TRELLIS.2 4B](https://empiriolabs.ai/models/trellis-2-4b) | Microsoft | `POST /v1/3d/generations` | [models/trellis-2-4b](models/trellis-2-4b) |
 
 ### Audio Generation (46)
@@ -179,7 +184,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Tavily Research](https://empiriolabs.ai/models/tavily-research) | Tavily | `POST /v1/research` | [models/tavily-research](models/tavily-research) |
 | [Tavily Search](https://empiriolabs.ai/models/tavily-search) | Tavily | `POST /v1/search` | [models/tavily-search](models/tavily-search) |
 
-### Text Generation (76)
+### Text Generation (78)
 
 | Model | Provider | Endpoint | Examples |
 | --- | --- | --- | --- |
@@ -215,6 +220,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [MiniMax M4](https://empiriolabs.ai/models/minimax-m4) | MiniMax | `POST /v1/chat/completions` | [models/minimax-m4](models/minimax-m4) |
 | [Mistral Small 3.1](https://empiriolabs.ai/models/mistral-small-3-1) | Mistral AI | `POST /v1/chat/completions` | [models/mistral-small-3-1](models/mistral-small-3-1) |
 | [Mistral Small 4](https://empiriolabs.ai/models/mistral-small-4) | Mistral AI | `POST /v1/chat/completions` | [models/mistral-small-4](models/mistral-small-4) |
+| [Muse Ember 1.1](https://empiriolabs.ai/models/muse-ember-1-1) | Meta AI | `POST /v1/chat/completions` | [models/muse-ember-1-1](models/muse-ember-1-1) |
 | [Muse Glimmer 30B](https://empiriolabs.ai/models/muse-glimmer-30b) | Meta AI | `POST /v1/chat/completions` | [models/muse-glimmer-30b](models/muse-glimmer-30b) |
 | [Muse Spark 1.1](https://empiriolabs.ai/models/muse-spark-1-1) | Meta AI | `POST /v1/chat/completions` | [models/muse-spark-1-1](models/muse-spark-1-1) |
 | [Muse Spark 1.2](https://empiriolabs.ai/models/muse-spark-1-2) | Meta AI | `POST /v1/chat/completions` | [models/muse-spark-1-2](models/muse-spark-1-2) |
@@ -223,6 +229,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Nova Lite 2](https://empiriolabs.ai/models/nova-lite-2) | Amazon | `POST /v1/chat/completions` | [models/nova-lite-2](models/nova-lite-2) |
 | [Nova Micro 1.0](https://empiriolabs.ai/models/nova-micro-1-0) | Amazon | `POST /v1/chat/completions` | [models/nova-micro-1-0](models/nova-micro-1-0) |
 | [Nova Pro 1.0](https://empiriolabs.ai/models/nova-pro-1-0) | Amazon | `POST /v1/chat/completions` | [models/nova-pro-1-0](models/nova-pro-1-0) |
+| [Qwen Audio 3.1 Understanding](https://empiriolabs.ai/models/qwen-audio-3-1-understanding) | Alibaba Cloud | `POST /v1/chat/completions` | [models/qwen-audio-3-1-understanding](models/qwen-audio-3-1-understanding) |
 | [Qwen3.5 122B-A10B](https://empiriolabs.ai/models/qwen3-5-122b-a10b) | Alibaba Cloud | `POST /v1/chat/completions` | [models/qwen3-5-122b-a10b](models/qwen3-5-122b-a10b) |
 | [Qwen3.5 27B](https://empiriolabs.ai/models/qwen3-5-27b) | Alibaba Cloud | `POST /v1/chat/completions` | [models/qwen3-5-27b](models/qwen3-5-27b) |
 | [Qwen3.5 35B-A3B](https://empiriolabs.ai/models/qwen3-5-35b-a3b) | Alibaba Cloud | `POST /v1/chat/completions` | [models/qwen3-5-35b-a3b](models/qwen3-5-35b-a3b) |

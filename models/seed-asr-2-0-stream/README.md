@@ -1,6 +1,6 @@
 # Seed ASR 2.0 Stream API examples
 
-Live transcription over a WebSocket in 67 languages: Chinese and English arrive word by word while the speaker talks, other languages in passages, priced per hour of audio.
+Live WebSocket transcription in 67 languages, streaming Chinese and English word by word and other languages in passages, billed per hour.
 
 Seed ASR 2.0 Stream transcribes a live audio stream over a WebSocket at `wss://api.empiriolabs.ai/v1/realtime?model=seed-asr-2-0-stream`, not over the HTTP endpoints. Connect with the model id `seed-asr-2-0-stream` and send your EmpirioLabs API key as an `Authorization: Bearer` header on the handshake. Append base64 16-bit PCM audio and read transcript events back while the speaker is still talking. A browser cannot set headers on a WebSocket, so open this connection from your server and relay audio to the browser over your own socket.
 

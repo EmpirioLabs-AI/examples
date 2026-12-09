@@ -1,6 +1,6 @@
 # HappyWan API examples
 
-Single-pass video generation up to 45 seconds with native audio, up to 70 multimodal references (images, video, audio), video editing, video extension, MP4 or MOV output, and a fast Prime tier.
+Single-pass video up to 45 seconds with native audio, up to 70 image, video, and audio references, editing, extension, and a fast Prime tier.
 
 HappyWan runs through `POST /v1/videos/generations`. The request returns a `job_id` right away; poll `GET /v1/jobs/{job_id}` until the job completes and read the output URLs from the result.
 

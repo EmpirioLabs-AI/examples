@@ -1,6 +1,6 @@
 # Whisper Large v3 Turbo API examples
 
-Controlled Whisper Large v3 Turbo transcription with multilingual ASR, translation, VAD, timestamps, subtitles, hotwords, and decoder controls.
+Controlled self-hosted transcription with multilingual ASR, translation, VAD, timestamps, subtitles, hotwords, and full decoder controls.
 
 Whisper Large v3 Turbo transcribes audio through POST /v1/audio/transcriptions and returns the transcript. Upload the recording as file, or send its public URL in audio_url, with the model id whisper-large-v3-turbo. OpenAI SDKs work as-is. A request still running after about 100 seconds returns a job_id instead: poll GET /v1/jobs/{job_id} until the job completes, and its result holds the transcript. A Prefer: respond-async header asks for the job id at once.
 

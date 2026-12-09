@@ -1,6 +1,6 @@
 # Seed ASR 2.0 API examples
 
-Speech-to-text in 67 languages and Chinese dialects, with automatic language detection, speaker labels, word timestamps, hotwords and conversation context, for audio and video files of up to 5 hours.
+Speech-to-text in 67 languages and dialects with auto language detection, speaker labels, word timestamps, hotwords, and files up to 5 hours.
 
 Seed ASR 2.0 transcribes audio through POST /v1/audio/transcriptions and returns the transcript. Upload the recording as file, or send its public URL in audio_url, with the model id seed-asr-2-0. OpenAI SDKs work as-is. A request still running after about 100 seconds returns a job_id instead: poll GET /v1/jobs/{job_id} until the job completes, and its result holds the transcript. A Prefer: respond-async header asks for the job id at once.
 

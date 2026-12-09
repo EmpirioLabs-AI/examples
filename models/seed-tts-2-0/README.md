@@ -1,6 +1,6 @@
 # Seed TTS 2.0 API examples
 
-Context-aware speech that follows plain-language direction for emotion, tone and pace, with 203 preset voices, custom voices, word timestamps and audio streamed over SSE or WebSocket.
+Context-aware speech with plain-language emotion, tone, and pace control, 203 preset voices, custom voices, word timestamps, and streaming.
 
 Seed TTS 2.0 serves speech through `POST /v1/audio/speech` and returns playable audio. Send the text to speak as `input` with the model id `seed-tts-2-0`.
 

@@ -1,6 +1,6 @@
 # Seedance 2.5 Flash API examples
 
-Faster, lower-cost Seedance 2.5 for coherent clips up to 30 seconds at 480p or 720p, with image, video, and audio references, native audio, editing, and extension.
+Faster, lower-cost clips up to 30s at 480p or 720p with native audio, image, video, and audio references, editing, and video extension.
 
 Seedance 2.5 Flash runs through `POST /v1/videos/generations`. The request returns a `job_id` right away; poll `GET /v1/jobs/{job_id}` until the job completes and read the output URLs from the result.
 
