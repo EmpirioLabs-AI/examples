@@ -1,6 +1,6 @@
 # Pixverse Edit API examples
 
-Six video transformations in one model: prompt editing, restyling, subject swap, motion transfer, upscaling, and generated sound effects.
+Seven video transformations in one model: prompt editing, restyling, subject swap, motion transfer, upscaling, aspect-ratio expansion, and sound effects.
 
 Pixverse Edit runs through `POST /v1/videos/generations`. The request returns a `job_id` right away; poll `GET /v1/jobs/{job_id}` until the job completes and read the output URLs from the result.
 
