@@ -12,7 +12,7 @@
 Runnable cURL and Python for every model in the EmpirioLabs AI catalog.
 
 <p>
-  <a href="https://empiriolabs.ai/models"><img alt="243 models" src="https://img.shields.io/badge/Models-243-1f6feb?style=flat-square"></a>
+  <a href="https://empiriolabs.ai/models"><img alt="245 models" src="https://img.shields.io/badge/Models-245-1f6feb?style=flat-square"></a>
   <a href="https://docs.empiriolabs.ai/welcome"><img alt="Documentation" src="https://img.shields.io/badge/Docs-docs.empiriolabs.ai-0a66c2?style=flat-square"></a>
   <a href="https://platform.empiriolabs.ai/dashboard/api-keys"><img alt="Get an API key" src="https://img.shields.io/badge/API%20key-Get%20one-0b8a5a?style=flat-square"></a>
   <a href="LICENSE"><img alt="License: MIT-0" src="https://img.shields.io/badge/License-MIT--0-555555?style=flat-square"></a>
@@ -32,7 +32,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 
 ## Models
 
-243 models in 12 categories: [3D Generation](#3d-generation-26), [Audio Generation](#audio-generation-46), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-1), [Embeddings](#embeddings-4), [Image Generation](#image-generation-18), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-78), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-15), [Video Generation](#video-generation-38).
+245 models in 12 categories: [3D Generation](#3d-generation-26), [Audio Generation](#audio-generation-46), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-1), [Embeddings](#embeddings-4), [Image Generation](#image-generation-18), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-78), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-17), [Video Generation](#video-generation-38).
 
 ### 3D Generation (26)
 
@@ -274,12 +274,14 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [GPTZero](https://empiriolabs.ai/models/gptzero) | GPTZero | `POST /v1/chat/completions` | [models/gptzero](models/gptzero) |
 | [Manus](https://empiriolabs.ai/models/manus) | Manus | `POST /v1/agents/run` | [models/manus](models/manus) |
 
-### Transcription (15)
+### Transcription (17)
 
 | Model | Provider | Endpoint | Examples |
 | --- | --- | --- | --- |
 | [Deepgram Nova-3](https://empiriolabs.ai/models/deepgram-nova-3) | Deepgram | `POST /v1/audio/transcriptions` | [models/deepgram-nova-3](models/deepgram-nova-3) |
 | [Deepgram Nova-3 Stream](https://empiriolabs.ai/models/deepgram-nova-3-stream) | Deepgram | `WEBSOCKET /v1/realtime` | [models/deepgram-nova-3-stream](models/deepgram-nova-3-stream) |
+| [Gemini Transcribe 1](https://empiriolabs.ai/models/gemini-transcribe-1) | Google | `POST /v1/audio/transcriptions` | [models/gemini-transcribe-1](models/gemini-transcribe-1) |
+| [Gemini Transcribe Live 1](https://empiriolabs.ai/models/gemini-transcribe-live-1) | Google | `WEBSOCKET /v1/realtime` | [models/gemini-transcribe-live-1](models/gemini-transcribe-live-1) |
 | [OpenAI Whisper 1](https://empiriolabs.ai/models/openai-whisper-1) | OpenAI | `POST /v1/audio/transcriptions` | [models/openai-whisper-1](models/openai-whisper-1) |
 | [Qwen Audio 3.0 ASR](https://empiriolabs.ai/models/qwen-audio-3-0-asr) | Alibaba Cloud | `POST /v1/audio/transcriptions` | [models/qwen-audio-3-0-asr](models/qwen-audio-3-0-asr) |
 | [Qwen Audio 3.0 ASR Stream](https://empiriolabs.ai/models/qwen-audio-3-0-asr-stream) | Alibaba Cloud | `WEBSOCKET /v1/realtime` | [models/qwen-audio-3-0-asr-stream](models/qwen-audio-3-0-asr-stream) |
