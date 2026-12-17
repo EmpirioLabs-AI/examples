@@ -12,7 +12,7 @@
 Runnable cURL and Python for every model in the EmpirioLabs AI catalog.
 
 <p>
-  <a href="https://empiriolabs.ai/models"><img alt="248 models" src="https://img.shields.io/badge/Models-248-1f6feb?style=flat-square"></a>
+  <a href="https://empiriolabs.ai/models"><img alt="257 models" src="https://img.shields.io/badge/Models-257-1f6feb?style=flat-square"></a>
   <a href="https://docs.empiriolabs.ai/welcome"><img alt="Documentation" src="https://img.shields.io/badge/Docs-docs.empiriolabs.ai-0a66c2?style=flat-square"></a>
   <a href="https://platform.empiriolabs.ai/dashboard/api-keys"><img alt="Get an API key" src="https://img.shields.io/badge/API%20key-Get%20one-0b8a5a?style=flat-square"></a>
   <a href="LICENSE"><img alt="License: MIT-0" src="https://img.shields.io/badge/License-MIT--0-555555?style=flat-square"></a>
@@ -32,7 +32,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 
 ## Models
 
-248 models in 12 categories: [3D Generation](#3d-generation-26), [Audio Generation](#audio-generation-46), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-1), [Embeddings](#embeddings-4), [Image Generation](#image-generation-18), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-80), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-17), [Video Generation](#video-generation-39).
+257 models in 12 categories: [3D Generation](#3d-generation-26), [Audio Generation](#audio-generation-47), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-2), [Embeddings](#embeddings-4), [Image Generation](#image-generation-19), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-84), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-17), [Video Generation](#video-generation-41).
 
 ### 3D Generation (26)
 
@@ -65,7 +65,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Meshy Video to Motion](https://empiriolabs.ai/models/meshy-video-to-motion) | Meshy | `POST /v1/3d/generations` | [models/meshy-video-to-motion](models/meshy-video-to-motion) |
 | [TRELLIS.2 4B](https://empiriolabs.ai/models/trellis-2-4b) | Microsoft | `POST /v1/3d/generations` | [models/trellis-2-4b](models/trellis-2-4b) |
 
-### Audio Generation (46)
+### Audio Generation (47)
 
 | Model | Provider | Endpoint | Examples |
 | --- | --- | --- | --- |
@@ -94,6 +94,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Qwen3.8 LiveTranslate Flash Realtime](https://empiriolabs.ai/models/qwen3-8-livetranslate-flash-realtime) | Alibaba Cloud | `WEBSOCKET /v1/realtime` | [models/qwen3-8-livetranslate-flash-realtime](models/qwen3-8-livetranslate-flash-realtime) |
 | [Qwen3.8 Omni Flash Realtime](https://empiriolabs.ai/models/qwen3-8-omni-flash-realtime) | Alibaba Cloud | `WEBSOCKET /v1/realtime` | [models/qwen3-8-omni-flash-realtime](models/qwen3-8-omni-flash-realtime) |
 | [Seed Audio 1.0](https://empiriolabs.ai/models/seed-audio-1-0) | ByteDance | `POST /v1/audio/generations` | [models/seed-audio-1-0](models/seed-audio-1-0) |
+| [Seed Audio 1.5](https://empiriolabs.ai/models/seed-audio-1-5) | ByteDance | `POST /v1/audio/generations` | [models/seed-audio-1-5](models/seed-audio-1-5) |
 | [Seed Live Interpretation 2.0](https://empiriolabs.ai/models/seed-live-interpretation-2-0) | ByteDance | `WEBSOCKET /v1/realtime` | [models/seed-live-interpretation-2-0](models/seed-live-interpretation-2-0) |
 | [Seed TTS 2.0](https://empiriolabs.ai/models/seed-tts-2-0) | ByteDance | `POST /v1/audio/speech` | [models/seed-tts-2-0](models/seed-tts-2-0) |
 | [Seed TTS 3.0](https://empiriolabs.ai/models/seed-tts-3-0) | ByteDance | `POST /v1/audio/speech` | [models/seed-tts-3-0](models/seed-tts-3-0) |
@@ -122,11 +123,12 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | --- | --- | --- | --- |
 | [Aplomb 1](https://empiriolabs.ai/models/aplomb-1) | EmpirioLabs | `POST /v1/decisions` | [models/aplomb-1](models/aplomb-1) |
 
-### Document OCR (1)
+### Document OCR (2)
 
 | Model | Provider | Endpoint | Examples |
 | --- | --- | --- | --- |
 | [LightOnOCR-3 4B](https://empiriolabs.ai/models/lightonocr-3-4b) | LightOn | `POST /v1/ocr` | [models/lightonocr-3-4b](models/lightonocr-3-4b) |
+| [Unlimited OCR 2](https://empiriolabs.ai/models/unlimited-ocr-2) | Baidu | `POST /v1/chat/completions` | [models/unlimited-ocr-2](models/unlimited-ocr-2) |
 
 ### Embeddings (4)
 
@@ -137,7 +139,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Tongyi Embedding Vision Flash](https://empiriolabs.ai/models/tongyi-embedding-vision-flash) | Alibaba Cloud | `POST /v1/embeddings` | [models/tongyi-embedding-vision-flash](models/tongyi-embedding-vision-flash) |
 | [Tongyi Embedding Vision Plus](https://empiriolabs.ai/models/tongyi-embedding-vision-plus) | Alibaba Cloud | `POST /v1/embeddings` | [models/tongyi-embedding-vision-plus](models/tongyi-embedding-vision-plus) |
 
-### Image Generation (18)
+### Image Generation (19)
 
 | Model | Provider | Endpoint | Examples |
 | --- | --- | --- | --- |
@@ -146,6 +148,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Grok Imagine Image 2.0](https://empiriolabs.ai/models/grok-imagine-image-2-0) | xAI | `POST /v1/images/generations` | [models/grok-imagine-image-2-0](models/grok-imagine-image-2-0) |
 | [Hunyuan Image 3](https://empiriolabs.ai/models/hunyuan-image-3) | Tencent | `POST /v1/images/generations` | [models/hunyuan-image-3](models/hunyuan-image-3) |
 | [MOSS-Image Turbo](https://empiriolabs.ai/models/moss-image-turbo) | OpenMOSS | `POST /v1/images/generations` | [models/moss-image-turbo](models/moss-image-turbo) |
+| [Muse Image 2](https://empiriolabs.ai/models/muse-image-2) | Meta AI | `POST /v1/images/generations` | [models/muse-image-2](models/muse-image-2) |
 | [Qwen Image 2.0](https://empiriolabs.ai/models/qwen-image-2-0) | Alibaba Cloud | `POST /v1/images/generations` | [models/qwen-image-2-0](models/qwen-image-2-0) |
 | [Qwen Image 2.1](https://empiriolabs.ai/models/qwen-image-2-1) | Alibaba Cloud | `POST /v1/images/generations` | [models/qwen-image-2-1](models/qwen-image-2-1) |
 | [Qwen Image 3.0](https://empiriolabs.ai/models/qwen-image-3-0) | Alibaba Cloud | `POST /v1/images/generations` | [models/qwen-image-3-0](models/qwen-image-3-0) |
@@ -184,7 +187,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Tavily Research](https://empiriolabs.ai/models/tavily-research) | Tavily | `POST /v1/research` | [models/tavily-research](models/tavily-research) |
 | [Tavily Search](https://empiriolabs.ai/models/tavily-search) | Tavily | `POST /v1/search` | [models/tavily-search](models/tavily-search) |
 
-### Text Generation (80)
+### Text Generation (84)
 
 | Model | Provider | Endpoint | Examples |
 | --- | --- | --- | --- |
@@ -193,7 +196,10 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [DeepSeek V4 Pro 0813](https://empiriolabs.ai/models/deepseek-v4-pro-0813) | DeepSeek | `POST /v1/chat/completions` | [models/deepseek-v4-pro-0813](models/deepseek-v4-pro-0813) |
 | [DeepSeek V4.1 Flash 1017](https://empiriolabs.ai/models/deepseek-v4-1-flash-1017) | DeepSeek | `POST /v1/chat/completions` | [models/deepseek-v4-1-flash-1017](models/deepseek-v4-1-flash-1017) |
 | [DeepSeek V4.1 Flash 1214](https://empiriolabs.ai/models/deepseek-v4-1-flash-1214) | DeepSeek | `POST /v1/chat/completions` | [models/deepseek-v4-1-flash-1214](models/deepseek-v4-1-flash-1214) |
+| [ERNIE 5.5 Flash Preview](https://empiriolabs.ai/models/ernie-5-5-flash-preview) | Baidu | `POST /v1/chat/completions` | [models/ernie-5-5-flash-preview](models/ernie-5-5-flash-preview) |
+| [ERNIE Light DT 1.0](https://empiriolabs.ai/models/ernie-light-dt-1-0) | Baidu | `POST /v1/chat/completions` | [models/ernie-light-dt-1-0](models/ernie-light-dt-1-0) |
 | [Fugu Max](https://empiriolabs.ai/models/fugu-max) | Sakana AI | `POST /v1/chat/completions` | [models/fugu-max](models/fugu-max) |
+| [Fugu Max v2.0](https://empiriolabs.ai/models/fugu-max-v2-0) | Sakana AI | `POST /v1/chat/completions` | [models/fugu-max-v2-0](models/fugu-max-v2-0) |
 | [Fugu Ultra v1.0](https://empiriolabs.ai/models/fugu-ultra-v1-0) | Sakana AI | `POST /v1/chat/completions` | [models/fugu-ultra-v1-0](models/fugu-ultra-v1-0) |
 | [Fugu Ultra v1.1](https://empiriolabs.ai/models/fugu-ultra-v1-1) | Sakana AI | `POST /v1/chat/completions` | [models/fugu-ultra-v1-1](models/fugu-ultra-v1-1) |
 | [Fugu Ultra v2.0](https://empiriolabs.ai/models/fugu-ultra-v2-0) | Sakana AI | `POST /v1/chat/completions` | [models/fugu-ultra-v2-0](models/fugu-ultra-v2-0) |
@@ -268,6 +274,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Step 5 Preview](https://empiriolabs.ai/models/step-5-preview) | StepFun | `POST /v1/chat/completions` | [models/step-5-preview](models/step-5-preview) |
 | [StepAudio 2.5 Chat](https://empiriolabs.ai/models/stepaudio-2-5-chat) | StepFun | `POST /v1/chat/completions` | [models/stepaudio-2-5-chat](models/stepaudio-2-5-chat) |
 | [StepAudio 3 Chat](https://empiriolabs.ai/models/stepaudio-3-chat) | StepFun | `POST /v1/chat/completions` | [models/stepaudio-3-chat](models/stepaudio-3-chat) |
+| [Unlimited SVG](https://empiriolabs.ai/models/unlimited-svg) | Baidu | `POST /v1/chat/completions` | [models/unlimited-svg](models/unlimited-svg) |
 
 ### Tools & Agents (2)
 
@@ -298,7 +305,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [StepAudio 3 ASR Max](https://empiriolabs.ai/models/stepaudio-3-asr-max) | StepFun | `POST /v1/audio/transcriptions` | [models/stepaudio-3-asr-max](models/stepaudio-3-asr-max) |
 | [Whisper Large v3 Turbo](https://empiriolabs.ai/models/whisper-large-v3-turbo) | OpenAI | `POST /v1/audio/transcriptions` | [models/whisper-large-v3-turbo](models/whisper-large-v3-turbo) |
 
-### Video Generation (39)
+### Video Generation (41)
 
 | Model | Provider | Endpoint | Examples |
 | --- | --- | --- | --- |
@@ -310,6 +317,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Kling 3.0 Turbo](https://empiriolabs.ai/models/kling-3-0-turbo) | Kling AI | `POST /v1/videos/generations` | [models/kling-3-0-turbo](models/kling-3-0-turbo) |
 | [Kling 4.0](https://empiriolabs.ai/models/kling-4-0) | Kling AI | `POST /v1/videos/generations` | [models/kling-4-0](models/kling-4-0) |
 | [Kling 4.0 Flash](https://empiriolabs.ai/models/kling-4-0-flash) | Kling AI | `POST /v1/videos/generations` | [models/kling-4-0-flash](models/kling-4-0-flash) |
+| [Kling 4.5 Preview](https://empiriolabs.ai/models/kling-4-5-preview) | Kling AI | `POST /v1/videos/generations` | [models/kling-4-5-preview](models/kling-4-5-preview) |
 | [Kling O3](https://empiriolabs.ai/models/kling-o3) | Kling AI | `POST /v1/videos/generations` | [models/kling-o3](models/kling-o3) |
 | [Kling V3](https://empiriolabs.ai/models/kling-v3) | Kling AI | `POST /v1/videos/generations` | [models/kling-v3](models/kling-v3) |
 | [Kling v3 Motion Control](https://empiriolabs.ai/models/kling-v3-motion-control) | Kling AI | `POST /v1/videos/generations` | [models/kling-v3-motion-control](models/kling-v3-motion-control) |
@@ -317,6 +325,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [MiniMax H3 Highspeed](https://empiriolabs.ai/models/minimax-h3-highspeed) | MiniMax | `POST /v1/videos/generations` | [models/minimax-h3-highspeed](models/minimax-h3-highspeed) |
 | [MiniMax H3 Lite](https://empiriolabs.ai/models/minimax-h3-lite) | MiniMax | `POST /v1/videos/generations` | [models/minimax-h3-lite](models/minimax-h3-lite) |
 | [MOSS Video and Audio](https://empiriolabs.ai/models/moss-video-and-audio) | OpenMOSS | `POST /v1/videos/generations` | [models/moss-video-and-audio](models/moss-video-and-audio) |
+| [Muse Video 2](https://empiriolabs.ai/models/muse-video-2) | Meta AI | `POST /v1/videos/generations` | [models/muse-video-2](models/muse-video-2) |
 | [Pixverse Avatar](https://empiriolabs.ai/models/pixverse-avatar) | PixVerse | `POST /v1/videos/generations` | [models/pixverse-avatar](models/pixverse-avatar) |
 | [Pixverse C1](https://empiriolabs.ai/models/pixverse-c1) | PixVerse | `POST /v1/videos/generations` | [models/pixverse-c1](models/pixverse-c1) |
 | [Pixverse Edit](https://empiriolabs.ai/models/pixverse-edit) | PixVerse | `POST /v1/videos/generations` | [models/pixverse-edit](models/pixverse-edit) |
