@@ -2,9 +2,9 @@
 """Generate README.md and models/ from the EmpirioLabs AI examples feed.
 
 The feed (https://catalog.empiriolabs.ai/examples.json) carries, for every model with a page on
-empiriolabs.ai, the code that page shows: cURL and Python. This script turns each model into a folder
-of runnable files that read the API key from the EMPIRIOLABS_API_KEY environment variable, plus an
-index. .github/workflows/refresh.yml runs it every hour and commits what changed.
+empiriolabs.ai, the code that page shows: cURL and Python, and for a model a web page can play, the
+browser JavaScript. This script turns each model into a folder of files that read the API key from the
+EMPIRIOLABS_API_KEY environment variable (a browser file never holds a key), plus an index. .github/workflows/refresh.yml runs it every hour and commits what changed.
 
 Usage:
   python scripts/build_examples.py                      # write README.md and models/ from the live feed
@@ -36,7 +36,8 @@ LOGO_LIGHT = "https://raw.githubusercontent.com/EmpirioLabs-AI/assets/main/logo-
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9.-]{0,79}$")
 PATH_RE = re.compile(r"^/v1/[A-Za-z0-9/_{}.:-]+$")
 METHODS = {"GET", "POST", "WEBSOCKET"}
-CODE_HOSTS = re.compile(r"^(https://(api\.empiriolabs\.ai|example\.com|arxiv\.org)|wss://api\.empiriolabs\.ai)$")
+# media.empiriolabs.ai: our public media host, whose files (a model's logo) are sample inputs, as for OCR.
+CODE_HOSTS = re.compile(r"^(https://(api\.empiriolabs\.ai|media\.empiriolabs\.ai|example\.com|arxiv\.org)|wss://api\.empiriolabs\.ai)$")
 # kind: (file name, language)
 KINDS = {
     "curl": ("request.sh", "bash"),
@@ -45,8 +46,13 @@ KINDS = {
     "python": ("example.py", "python"),
     "python-openai": ("example.py", "python"),
     "python-websocket": ("realtime.py", "python"),
+    # Runs in a web page: it connects with a client secret its server created, never with an API key.
+    "javascript-browser": ("browser.js", "javascript"),
 }
-MODEL_FILES = {"README.md", "request.sh", "submit.sh", "poll.sh", "example.py", "example_openai.py", "realtime.py"}
+MODEL_FILES = {"README.md", "request.sh", "submit.sh", "poll.sh", "example.py", "example_openai.py", "realtime.py",
+               "browser.js"}
+# Anything that would put a key, or the header that carries one, into code a browser downloads.
+BROWSER_KEY_RE = re.compile(r"EMPIRIOLABS_API_KEY|sk-empiriolabs|Authorization|Bearer", re.I)
 MAX_MODELS = 2000
 EM_DASH = "\u2014"
 
@@ -127,6 +133,8 @@ def validate(feed):
             if block.get("language") != KINDS[kind][1]:
                 raise FeedError(where + ": " + kind + " is not " + KINDS[kind][1])
             code = text(block.get("code"), where + " " + kind + " code", 20000)
+            if kind == "javascript-browser" and BROWSER_KEY_RE.search(code):
+                raise FeedError(where + ": the browser example would hold an API key")
             for host in re.findall(r"\b(?:https?|wss?)://[A-Za-z0-9.-]+", code):
                 if not CODE_HOSTS.match(host):
                     raise FeedError(where + ": " + kind + " code reaches " + host)
@@ -206,6 +214,12 @@ def shell_code(code, kind):
 
 def render_file(model, block, name):
     title = model["name"] + ", " + block["title"]
+    if name.endswith(".js"):
+        lines = ["// " + title + ".", "// " + model["page"],
+                 "// Runs in a web page, not in a terminal, and never holds your API key."]
+        if any(b["kind"] == "curl" for b in model["blocks"]):
+            lines.append("// Your server makes the request in request.sh and passes the client secret to the page.")
+        return "\n".join(lines) + "\n\n" + block["code"].rstrip("\n") + "\n"
     if name.endswith(".sh"):
         body = shell_code(block["code"], block["kind"])
         return "\n".join([
@@ -241,6 +255,8 @@ def run_lines(model, names):
             lines.append("JOB_ID=<the job_id submit.sh returned> bash " + name)
         elif name.endswith(".sh"):
             lines.append("bash " + name)
+        elif name.endswith(".js"):
+            lines.append("# " + name + " runs in your web page: its first lines say what the page and your server need")
         else:
             needs = python_requirements(python_code(block["code"]))
             lines.append(("pip install " + " ".join(needs) + " && " if needs else "") + "python " + name)
@@ -270,7 +286,7 @@ def render_model_readme(model, names, files):
     ] + run_lines(model, names) + ["```", ""]
     for block in model["blocks"]:
         name = names[block["kind"]]
-        language = "bash" if name.endswith(".sh") else "python"
+        language = "bash" if name.endswith(".sh") else "javascript" if name.endswith(".js") else "python"
         lines += ["## " + plain(block["title"]), "", "[`" + name + "`](" + name + ")", "", "```" + language,
                   files[name].rstrip("\n"), "```", ""]
     lines += ["## Links", "", "- [" + cell(model["name"]) + " pricing and specs](" + model["page"] + ")",
