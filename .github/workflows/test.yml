@@ -25,3 +25,4 @@ jobs:
           set -e
           find models -name '*.py' -print0 | xargs -0 python -m py_compile
           find models -name '*.sh' -print0 | xargs -0 -n1 bash -n
+          find models -name '*.js' -print0 | xargs -0 -r -n1 node --check

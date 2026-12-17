@@ -20,7 +20,7 @@ import sys
 
 ALLOWED = re.compile(
     r"^(README\.md|models/[a-z0-9][a-z0-9.-]{0,79}/"
-    r"(README\.md|request\.sh|submit\.sh|poll\.sh|example\.py|example_openai\.py|realtime\.py))$"
+    r"(README\.md|request\.sh|submit\.sh|poll\.sh|example\.py|example_openai\.py|realtime\.py|browser\.js))$"
 )
 REGULAR = {"000000", "100644"}  # absent (an addition's old side or a deletion's new side), or a plain file
 
