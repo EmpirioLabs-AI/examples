@@ -1,6 +1,6 @@
 # Gemini 4 Live API examples
 
-Low-latency voice conversation with optional background reasoning, 30 voices, live video input, tool calling, and replies you can interrupt as you speak.
+Low-latency voice conversation with optional background reasoning, 2,000+ voices, live video input, tool calling, and replies you can interrupt.
 
 Gemini 4 Live holds a live conversation over a WebSocket at `wss://api.empiriolabs.ai/v1/realtime?model=gemini-4-live`, not over the HTTP endpoints. Connect with the model id `gemini-4-live` and send your EmpirioLabs API key as an `Authorization: Bearer` header on the handshake. Audio travels both ways as base64 16-bit PCM. A browser cannot set headers on a WebSocket, so open this connection from your server and relay audio to the browser over your own socket.
 
