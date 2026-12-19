@@ -12,7 +12,7 @@
 Runnable cURL and Python for every model in the EmpirioLabs AI catalog.
 
 <p>
-  <a href="https://empiriolabs.ai/models"><img alt="258 models" src="https://img.shields.io/badge/Models-258-1f6feb?style=flat-square"></a>
+  <a href="https://empiriolabs.ai/models"><img alt="259 models" src="https://img.shields.io/badge/Models-259-1f6feb?style=flat-square"></a>
   <a href="https://docs.empiriolabs.ai/welcome"><img alt="Documentation" src="https://img.shields.io/badge/Docs-docs.empiriolabs.ai-0a66c2?style=flat-square"></a>
   <a href="https://platform.empiriolabs.ai/dashboard/api-keys"><img alt="Get an API key" src="https://img.shields.io/badge/API%20key-Get%20one-0b8a5a?style=flat-square"></a>
   <a href="LICENSE"><img alt="License: MIT-0" src="https://img.shields.io/badge/License-MIT--0-555555?style=flat-square"></a>
@@ -32,7 +32,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 
 ## Models
 
-258 models in 13 categories: [3D Generation](#3d-generation-26), [Audio Generation](#audio-generation-47), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-2), [Embeddings](#embeddings-4), [Image Generation](#image-generation-19), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-83), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-17), [Video Generation](#video-generation-42), [World Models](#world-models-1).
+259 models in 13 categories: [3D Generation](#3d-generation-26), [Audio Generation](#audio-generation-47), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-2), [Embeddings](#embeddings-4), [Image Generation](#image-generation-19), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-84), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-17), [Video Generation](#video-generation-42), [World Models](#world-models-1).
 
 ### 3D Generation (26)
 
@@ -187,7 +187,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Tavily Research](https://empiriolabs.ai/models/tavily-research) | Tavily | `POST /v1/research` | [models/tavily-research](models/tavily-research) |
 | [Tavily Search](https://empiriolabs.ai/models/tavily-search) | Tavily | `POST /v1/search` | [models/tavily-search](models/tavily-search) |
 
-### Text Generation (83)
+### Text Generation (84)
 
 | Model | Provider | Endpoint | Examples |
 | --- | --- | --- | --- |
@@ -229,6 +229,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Mistral Small 3.1](https://empiriolabs.ai/models/mistral-small-3-1) | Mistral AI | `POST /v1/chat/completions` | [models/mistral-small-3-1](models/mistral-small-3-1) |
 | [Mistral Small 4](https://empiriolabs.ai/models/mistral-small-4) | Mistral AI | `POST /v1/chat/completions` | [models/mistral-small-4](models/mistral-small-4) |
 | [Muse Ember 1.1](https://empiriolabs.ai/models/muse-ember-1-1) | Meta AI | `POST /v1/chat/completions` | [models/muse-ember-1-1](models/muse-ember-1-1) |
+| [Muse Glimmer 1.5 30B](https://empiriolabs.ai/models/muse-glimmer-1-5-30b) | Meta AI | `POST /v1/chat/completions` | [models/muse-glimmer-1-5-30b](models/muse-glimmer-1-5-30b) |
 | [Muse Glimmer 30B](https://empiriolabs.ai/models/muse-glimmer-30b) | Meta AI | `POST /v1/chat/completions` | [models/muse-glimmer-30b](models/muse-glimmer-30b) |
 | [Muse Spark 1.1](https://empiriolabs.ai/models/muse-spark-1-1) | Meta AI | `POST /v1/chat/completions` | [models/muse-spark-1-1](models/muse-spark-1-1) |
 | [Muse Spark 1.2](https://empiriolabs.ai/models/muse-spark-1-2) | Meta AI | `POST /v1/chat/completions` | [models/muse-spark-1-2](models/muse-spark-1-2) |
