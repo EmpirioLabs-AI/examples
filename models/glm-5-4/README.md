@@ -1,6 +1,6 @@
 # GLM 5.4 API examples
 
-Flagship coding and agent model with 1M context, 128K output, image input, low, high, or max reasoning, web search, and tool calling.
+Flagship coding and agent model with 1M context, 128K output, image and video input, low, high, or max reasoning, web search, and tool calling.
 
 GLM 5.4 serves the OpenAI-compatible Chat Completions API. Point any OpenAI SDK at `https://api.empiriolabs.ai/v1` with your EmpirioLabs API key and use the model id `glm-5-4`.
 

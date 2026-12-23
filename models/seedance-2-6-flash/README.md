@@ -1,6 +1,6 @@
 # Seedance 2.6 Flash API examples
 
-Faster, lower-cost Seedance 2.6 clips of 4 to 30 seconds at 720p or 1080p with native audio, first and last frames, and image and audio references.
+Faster, lower-cost Seedance 2.6 clips up to 30s at 480p, 720p or 1080p with native audio, image, video, and audio references, editing, and video extension.
 
 Seedance 2.6 Flash runs through `POST /v1/videos/generations`. The request returns a `job_id` right away; poll `GET /v1/jobs/{job_id}` until the job completes and read the output URLs from the result.
 
