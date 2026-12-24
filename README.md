@@ -12,7 +12,7 @@
 Runnable cURL and Python for every model in the EmpirioLabs AI catalog.
 
 <p>
-  <a href="https://empiriolabs.ai/models"><img alt="262 models" src="https://img.shields.io/badge/Models-262-1f6feb?style=flat-square"></a>
+  <a href="https://empiriolabs.ai/models"><img alt="261 models" src="https://img.shields.io/badge/Models-261-1f6feb?style=flat-square"></a>
   <a href="https://docs.empiriolabs.ai/welcome"><img alt="Documentation" src="https://img.shields.io/badge/Docs-docs.empiriolabs.ai-0a66c2?style=flat-square"></a>
   <a href="https://platform.empiriolabs.ai/dashboard/api-keys"><img alt="Get an API key" src="https://img.shields.io/badge/API%20key-Get%20one-0b8a5a?style=flat-square"></a>
   <a href="LICENSE"><img alt="License: MIT-0" src="https://img.shields.io/badge/License-MIT--0-555555?style=flat-square"></a>
@@ -32,7 +32,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 
 ## Models
 
-262 models in 13 categories: [3D Generation](#3d-generation-27), [Audio Generation](#audio-generation-47), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-2), [Embeddings](#embeddings-4), [Image Generation](#image-generation-19), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-84), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-17), [Video Generation](#video-generation-43), [World Models](#world-models-2).
+261 models in 13 categories: [3D Generation](#3d-generation-27), [Audio Generation](#audio-generation-46), [Decision Models](#decision-models-1), [Document OCR](#document-ocr-2), [Embeddings](#embeddings-4), [Image Generation](#image-generation-19), [Rerankers](#rerankers-1), [Research & Search](#research--search-13), [Text Generation](#text-generation-84), [Tools & Agents](#tools--agents-2), [Transcription](#transcription-17), [Video Generation](#video-generation-43), [World Models](#world-models-2).
 
 ### 3D Generation (27)
 
@@ -66,7 +66,7 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Seed3D 3.0](https://empiriolabs.ai/models/seed3d-3-0) | ByteDance | `POST /v1/3d/generations` | [models/seed3d-3-0](models/seed3d-3-0) |
 | [TRELLIS.2 4B](https://empiriolabs.ai/models/trellis-2-4b) | Microsoft | `POST /v1/3d/generations` | [models/trellis-2-4b](models/trellis-2-4b) |
 
-### Audio Generation (47)
+### Audio Generation (46)
 
 | Model | Provider | Endpoint | Examples |
 | --- | --- | --- | --- |
@@ -107,7 +107,6 @@ Requests are billed to your EmpirioLabs AI account at each model's listed price 
 | [Stable Audio 2.0](https://empiriolabs.ai/models/stable-audio-2-0) | Stability AI | `POST /v1/audio/generations` | [models/stable-audio-2-0](models/stable-audio-2-0) |
 | [Stable Audio 2.5](https://empiriolabs.ai/models/stable-audio-2-5) | Stability AI | `POST /v1/audio/generations` | [models/stable-audio-2-5](models/stable-audio-2-5) |
 | [Stable Audio 3 Medium](https://empiriolabs.ai/models/stable-audio-3-medium) | Stability AI | `POST /v1/audio/generations` | [models/stable-audio-3-medium](models/stable-audio-3-medium) |
-| [StepAudio 2.5 Realtime](https://empiriolabs.ai/models/stepaudio-2-5-realtime) | StepFun | `WEBSOCKET /v1/realtime` | [models/stepaudio-2-5-realtime](models/stepaudio-2-5-realtime) |
 | [StepAudio 2.5 TTS](https://empiriolabs.ai/models/stepaudio-2-5-tts) | StepFun | `POST /v1/audio/speech` | [models/stepaudio-2-5-tts](models/stepaudio-2-5-tts) |
 | [StepAudio 3 Gen](https://empiriolabs.ai/models/stepaudio-3-gen) | StepFun | `POST /v1/audio/generations` | [models/stepaudio-3-gen](models/stepaudio-3-gen) |
 | [StepAudio 3 Music](https://empiriolabs.ai/models/stepaudio-3-music) | StepFun | `POST /v1/audio/generations` | [models/stepaudio-3-music](models/stepaudio-3-music) |
