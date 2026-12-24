@@ -1,6 +1,6 @@
 # TTS 1.5 Max API examples
 
-Broadcast-quality voice synthesis with rich expressive prosody, 271+ voices across 15 languages, and real-time SSE streaming with per-word timestamps.
+Broadcast-quality voice synthesis with rich expressive prosody, 420+ voices across 15 languages, and real-time SSE streaming with per-word timestamps.
 
 TTS 1.5 Max serves speech through `POST /v1/audio/speech` and returns playable audio. Send the text to speak as `input` with the model id `tts-1-5-max`.
 

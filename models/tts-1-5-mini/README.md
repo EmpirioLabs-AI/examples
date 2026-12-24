@@ -1,6 +1,6 @@
 # TTS 1.5 Mini API examples
 
-Sub-130ms TTFB voice synthesis with 271+ voices across 15 languages, expressive prosody, and real-time SSE streaming for low-latency voice agents.
+Sub-130ms TTFB voice synthesis with 420+ voices across 15 languages, expressive prosody, and real-time SSE streaming for low-latency voice agents.
 
 TTS 1.5 Mini serves speech through `POST /v1/audio/speech` and returns playable audio. Send the text to speak as `input` with the model id `tts-1-5-mini`.
 
