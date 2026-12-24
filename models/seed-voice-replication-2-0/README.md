@@ -36,7 +36,7 @@ curl https://api.empiriolabs.ai/v1/audio/generations \
   -H "Content-Type: application/json" \
   -d '{
     "model": "seed-voice-replication-2-0",
-    "prompt": "Describe what you want Seed Voice Replication 2.0 to generate."
+    "audio": "https://example.com/audio.mp3"
   }'
 ```
 
@@ -76,7 +76,7 @@ response = requests.post(
     headers={"Authorization": f"Bearer {os.environ['EMPIRIOLABS_API_KEY']}"},
     json={
         "model": "seed-voice-replication-2-0",
-        "prompt": "Describe what you want Seed Voice Replication 2.0 to generate.",
+        "audio": "https://example.com/audio.mp3",
     },
 )
 job = response.json()

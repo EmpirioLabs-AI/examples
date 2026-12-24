@@ -9,5 +9,5 @@ curl https://api.empiriolabs.ai/v1/videos/generations \
   -H "Content-Type: application/json" \
   -d '{
     "model": "sonilo-video-translation",
-    "prompt": "Describe what you want Sonilo Video Translation to generate."
+    "video_url": "https://example.com/video.mp4"
   }'

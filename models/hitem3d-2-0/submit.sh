@@ -9,5 +9,5 @@ curl https://api.empiriolabs.ai/v1/3d/generations \
   -H "Content-Type: application/json" \
   -d '{
     "model": "hitem3d-2-0",
-    "prompt": "Describe what you want Hitem3D 2.0 to generate."
+    "image": "https://example.com/image.png"
   }'

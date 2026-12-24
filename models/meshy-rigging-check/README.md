@@ -36,7 +36,7 @@ curl https://api.empiriolabs.ai/v1/3d/generations \
   -H "Content-Type: application/json" \
   -d '{
     "model": "meshy-rigging-check",
-    "prompt": "Describe what you want Meshy Rigging Check to generate."
+    "generation_id": "<generation_id from an earlier result>"
   }'
 ```
 
@@ -76,7 +76,7 @@ response = requests.post(
     headers={"Authorization": f"Bearer {os.environ['EMPIRIOLABS_API_KEY']}"},
     json={
         "model": "meshy-rigging-check",
-        "prompt": "Describe what you want Meshy Rigging Check to generate.",
+        "generation_id": "<generation_id from an earlier result>",
     },
 )
 job = response.json()

@@ -36,7 +36,8 @@ curl https://api.empiriolabs.ai/v1/videos/generations \
   -H "Content-Type: application/json" \
   -d '{
     "model": "sonilo-video-to-video",
-    "prompt": "Describe what you want Sonilo Video to Video to generate."
+    "prompt": "Describe what you want Sonilo Video to Video to generate.",
+    "video_url": "https://example.com/video.mp4"
   }'
 ```
 
@@ -77,6 +78,7 @@ response = requests.post(
     json={
         "model": "sonilo-video-to-video",
         "prompt": "Describe what you want Sonilo Video to Video to generate.",
+        "video_url": "https://example.com/video.mp4",
     },
 )
 job = response.json()

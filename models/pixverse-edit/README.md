@@ -36,7 +36,8 @@ curl https://api.empiriolabs.ai/v1/videos/generations \
   -H "Content-Type: application/json" \
   -d '{
     "model": "pixverse-edit",
-    "prompt": "Describe what you want Pixverse Edit to generate."
+    "prompt": "Describe what you want Pixverse Edit to generate.",
+    "video": "https://example.com/video.mp4"
   }'
 ```
 
@@ -77,6 +78,7 @@ response = requests.post(
     json={
         "model": "pixverse-edit",
         "prompt": "Describe what you want Pixverse Edit to generate.",
+        "video": "https://example.com/video.mp4",
     },
 )
 job = response.json()

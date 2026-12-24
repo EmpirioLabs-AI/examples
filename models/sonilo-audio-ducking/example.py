@@ -14,7 +14,8 @@ response = requests.post(
     headers={"Authorization": f"Bearer {os.environ['EMPIRIOLABS_API_KEY']}"},
     json={
         "model": "sonilo-audio-ducking",
-        "prompt": "Describe what you want Sonilo Audio Ducking to generate.",
+        "voice_url": "https://example.com/voice.mp3",
+        "music_url": "https://example.com/music.mp3",
     },
 )
 job = response.json()

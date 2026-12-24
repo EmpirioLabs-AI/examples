@@ -15,6 +15,8 @@ response = requests.post(
     json={
         "model": "kling-v3-motion-control",
         "prompt": "Describe what you want Kling v3 Motion Control to generate.",
+        "reference_image": "https://example.com/reference-image.png",
+        "reference_video": "https://example.com/reference-video.mp4",
     },
 )
 job = response.json()

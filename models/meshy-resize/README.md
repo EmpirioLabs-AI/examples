@@ -36,7 +36,8 @@ curl https://api.empiriolabs.ai/v1/3d/generations \
   -H "Content-Type: application/json" \
   -d '{
     "model": "meshy-resize",
-    "prompt": "Describe what you want Meshy Resize to generate."
+    "model_url": "https://example.com/model.glb",
+    "resize_height": 1.8
   }'
 ```
 
@@ -76,7 +77,8 @@ response = requests.post(
     headers={"Authorization": f"Bearer {os.environ['EMPIRIOLABS_API_KEY']}"},
     json={
         "model": "meshy-resize",
-        "prompt": "Describe what you want Meshy Resize to generate.",
+        "model_url": "https://example.com/model.glb",
+        "resize_height": 1.8,
     },
 )
 job = response.json()

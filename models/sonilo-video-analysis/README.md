@@ -36,7 +36,7 @@ curl https://api.empiriolabs.ai/v1/chat/completions \
   -d '{
     "model": "sonilo-video-analysis",
     "messages": [
-      {"role": "user", "content": "Write a haiku about the ocean."}
+      {"role": "user", "content": [{"type": "text", "text": "Write a brief for this video."}, {"type": "video_url", "video_url": {"url": "https://example.com/video.mp4"}}]}
     ]
   }'
 ```
@@ -64,7 +64,7 @@ client = OpenAI(
 
 response = client.chat.completions.create(
     model="sonilo-video-analysis",
-    messages=[{"role": "user", "content": "Write a haiku about the ocean."}],
+    messages=[{"role": "user", "content": [{"type": "text", "text": "Write a brief for this video."}, {"type": "video_url", "video_url": {"url": "https://example.com/video.mp4"}}]}],
 )
 print(response.choices[0].message.content)
 ```

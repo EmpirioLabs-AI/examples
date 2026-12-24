@@ -9,5 +9,5 @@ curl https://api.empiriolabs.ai/v1/3d/generations \
   -H "Content-Type: application/json" \
   -d '{
     "model": "meshy-rigging-check",
-    "prompt": "Describe what you want Meshy Rigging Check to generate."
+    "generation_id": "<generation_id from an earlier result>"
   }'

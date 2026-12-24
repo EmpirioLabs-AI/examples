@@ -9,5 +9,6 @@ curl https://api.empiriolabs.ai/v1/audio/generations \
   -H "Content-Type: application/json" \
   -d '{
     "model": "sonilo-audio-ducking",
-    "prompt": "Describe what you want Sonilo Audio Ducking to generate."
+    "voice_url": "https://example.com/voice.mp3",
+    "music_url": "https://example.com/music.mp3"
   }'

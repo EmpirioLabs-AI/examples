@@ -14,7 +14,7 @@ response = requests.post(
     headers={"Authorization": f"Bearer {os.environ['EMPIRIOLABS_API_KEY']}"},
     json={
         "model": "meshy-rigging",
-        "prompt": "Describe what you want Meshy Rigging to generate.",
+        "model_url": "https://example.com/model.glb",
     },
 )
 job = response.json()

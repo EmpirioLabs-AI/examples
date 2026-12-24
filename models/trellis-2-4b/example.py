@@ -14,7 +14,7 @@ response = requests.post(
     headers={"Authorization": f"Bearer {os.environ['EMPIRIOLABS_API_KEY']}"},
     json={
         "model": "trellis-2-4b",
-        "prompt": "Describe what you want TRELLIS.2 4B to generate.",
+        "image": "https://example.com/image.png",
     },
 )
 job = response.json()

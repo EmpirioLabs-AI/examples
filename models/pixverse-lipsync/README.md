@@ -36,7 +36,8 @@ curl https://api.empiriolabs.ai/v1/videos/generations \
   -H "Content-Type: application/json" \
   -d '{
     "model": "pixverse-lipsync",
-    "prompt": "Describe what you want Pixverse Lip Sync to generate."
+    "lip_sync_tts_content": "Welcome to EmpirioLabs. Your build just finished.",
+    "video": "https://example.com/video.mp4"
   }'
 ```
 
@@ -76,7 +77,8 @@ response = requests.post(
     headers={"Authorization": f"Bearer {os.environ['EMPIRIOLABS_API_KEY']}"},
     json={
         "model": "pixverse-lipsync",
-        "prompt": "Describe what you want Pixverse Lip Sync to generate.",
+        "lip_sync_tts_content": "Welcome to EmpirioLabs. Your build just finished.",
+        "video": "https://example.com/video.mp4",
     },
 )
 job = response.json()

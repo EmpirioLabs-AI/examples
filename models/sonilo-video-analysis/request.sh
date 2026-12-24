@@ -10,6 +10,6 @@ curl https://api.empiriolabs.ai/v1/chat/completions \
   -d '{
     "model": "sonilo-video-analysis",
     "messages": [
-      {"role": "user", "content": "Write a haiku about the ocean."}
+      {"role": "user", "content": [{"type": "text", "text": "Write a brief for this video."}, {"type": "video_url", "video_url": {"url": "https://example.com/video.mp4"}}]}
     ]
   }'

@@ -14,7 +14,7 @@ response = requests.post(
     headers={"Authorization": f"Bearer {os.environ['EMPIRIOLABS_API_KEY']}"},
     json={
         "model": "seed3d-3-0",
-        "prompt": "Describe what you want Seed3D 3.0 to generate.",
+        "image": "https://example.com/image.png",
     },
 )
 job = response.json()

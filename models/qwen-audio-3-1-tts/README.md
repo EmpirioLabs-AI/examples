@@ -69,5 +69,6 @@ with open("speech.mp3", "wb") as f:
 
 - [Qwen Audio 3.1 TTS pricing and specs](https://empiriolabs.ai/models/qwen-audio-3-1-tts)
 - [Qwen Audio 3.1 TTS API reference](https://docs.empiriolabs.ai/models/qwen-audio-3-1-tts)
+- [Try Qwen Audio 3.1 TTS in the Playground](https://platform.empiriolabs.ai/dashboard/playground?model=qwen-audio-3-1-tts)
 
 [All EmpirioLabs AI examples](../../README.md)

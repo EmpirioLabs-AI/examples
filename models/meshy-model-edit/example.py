@@ -14,6 +14,7 @@ response = requests.post(
     headers={"Authorization": f"Bearer {os.environ['EMPIRIOLABS_API_KEY']}"},
     json={
         "model": "meshy-model-edit",
+        "model_url": "https://example.com/model.glb",
         "prompt": "Describe what you want Meshy Model Edit to generate.",
     },
 )

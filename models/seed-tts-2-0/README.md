@@ -69,5 +69,6 @@ with open("speech.mp3", "wb") as f:
 
 - [Seed TTS 2.0 pricing and specs](https://empiriolabs.ai/models/seed-tts-2-0)
 - [Seed TTS 2.0 API reference](https://docs.empiriolabs.ai/models/seed-tts-2-0)
+- [Try Seed TTS 2.0 in the Playground](https://platform.empiriolabs.ai/dashboard/playground?model=seed-tts-2-0)
 
 [All EmpirioLabs AI examples](../../README.md)

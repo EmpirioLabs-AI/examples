@@ -15,6 +15,7 @@ response = requests.post(
     json={
         "model": "pixverse-edit",
         "prompt": "Describe what you want Pixverse Edit to generate.",
+        "video": "https://example.com/video.mp4",
     },
 )
 job = response.json()

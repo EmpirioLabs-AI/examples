@@ -14,6 +14,7 @@ response = requests.post(
     headers={"Authorization": f"Bearer {os.environ['EMPIRIOLABS_API_KEY']}"},
     json={
         "model": "meshy-retexture",
+        "model_url": "https://example.com/model.glb",
         "prompt": "Describe what you want Meshy Retexture to generate.",
     },
 )

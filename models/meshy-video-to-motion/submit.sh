@@ -9,5 +9,5 @@ curl https://api.empiriolabs.ai/v1/3d/generations \
   -H "Content-Type: application/json" \
   -d '{
     "model": "meshy-video-to-motion",
-    "prompt": "Describe what you want Meshy Video to Motion to generate."
+    "video_url": "https://example.com/video.mp4"
   }'

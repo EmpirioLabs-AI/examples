@@ -9,5 +9,5 @@ curl https://api.empiriolabs.ai/v1/audio/generations \
   -H "Content-Type: application/json" \
   -d '{
     "model": "seed-voice-replication-2-0",
-    "prompt": "Describe what you want Seed Voice Replication 2.0 to generate."
+    "audio": "https://example.com/audio.mp3"
   }'

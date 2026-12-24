@@ -9,5 +9,6 @@ curl https://api.empiriolabs.ai/v1/3d/generations \
   -H "Content-Type: application/json" \
   -d '{
     "model": "meshy-retexture",
+    "model_url": "https://example.com/model.glb",
     "prompt": "Describe what you want Meshy Retexture to generate."
   }'

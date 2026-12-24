@@ -14,7 +14,7 @@ response = requests.post(
     headers={"Authorization": f"Bearer {os.environ['EMPIRIOLABS_API_KEY']}"},
     json={
         "model": "meshy-auto-split",
-        "prompt": "Describe what you want Meshy Auto Split to generate.",
+        "generation_id": "<generation_id from an earlier result>",
     },
 )
 job = response.json()

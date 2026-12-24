@@ -14,7 +14,7 @@ response = requests.post(
     headers={"Authorization": f"Bearer {os.environ['EMPIRIOLABS_API_KEY']}"},
     json={
         "model": "meshy-video-to-motion",
-        "prompt": "Describe what you want Meshy Video to Motion to generate.",
+        "video_url": "https://example.com/video.mp4",
     },
 )
 job = response.json()

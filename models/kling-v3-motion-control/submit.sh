@@ -9,5 +9,7 @@ curl https://api.empiriolabs.ai/v1/videos/generations \
   -H "Content-Type: application/json" \
   -d '{
     "model": "kling-v3-motion-control",
-    "prompt": "Describe what you want Kling v3 Motion Control to generate."
+    "prompt": "Describe what you want Kling v3 Motion Control to generate.",
+    "reference_image": "https://example.com/reference-image.png",
+    "reference_video": "https://example.com/reference-video.mp4"
   }'
